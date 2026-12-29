@@ -1,7 +1,7 @@
 Hello i'm ZINCO.
 
 I'm currently working on my education, and building a few projects alongside it.
-I focus on small Python command-line tools that catch problems early, like website monitoring and data checks. I also work on website security and scripting in Bash and PowerShell.
+I focus on small Python command-line tools that catch problems early, like website monitoring and data checks. I work on website security and scripting in Bash and PowerShell too. I also experiment with multi-AI workflows, where assistants like ChatGPT and Claude work together through shared notes.
 
 ## What I'm working on
 
