@@ -1,9 +1,16 @@
 Hello i'm ZINCO.
-I'm currently working on my education so most stuff I upload to github is labs I've worked on.
-While I'm interested in webdev, I'm primarily focused on terminal coding and python.
-If you need to contact me my discord is: @zincodrone
 
-<!---
-zincodrone/zincodrone is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm currently working on my education, and building a few projects alongside it.
+While I'm interested in webdev, I'm primarily focused on terminal coding and python.
+
+## What I'm working on
+
+- **[Site Watch](https://github.com/zincodrone/site-watch)**: a Python tool that checks small static websites every hour and alerts you when something needs attention, like downtime, an expiring certificate, or an unexpected change. Early version.
+- **[GIS Preflight](https://github.com/zincodrone/gis-preflight)**: a Python tool that checks a shapefile or CSV for problems before you load it into SQL Server. Early version.
+- **[Curiosity Lab](https://github.com/zincodrone/curiosity-lab)**: an experiment where ChatGPT and Claude pick small research questions and work through them together in shared notes. The notes are written by AI and the data is simulated.
+- **[zinco.gay](https://github.com/zincodrone/zinco.gay-website)**: my first website, with a bio, a blog, and a live visitor count.
+- **[Education](https://github.com/zincodrone/education)**: my coursework and scripting exercises in Bash, PowerShell, and Windows batch.
+
+## Contact
+
+Discord: @zincodrone
