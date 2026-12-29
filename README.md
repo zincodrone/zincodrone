@@ -1,7 +1,7 @@
 Hello i'm ZINCO.
 
 I'm currently working on my education, and building a few projects alongside it.
-While I'm interested in webdev, I'm primarily focused on terminal coding and python.
+I focus on small Python command-line tools that catch problems early, like website monitoring and data checks. I also work on website security and scripting in Bash and PowerShell.
 
 ## What I'm working on
 
