@@ -16,6 +16,19 @@ I focus on small Python command-line tools that catch problems early, like websi
 - **[Education](https://github.com/zincodrone/education)**: my coursework and scripting exercises in Bash, PowerShell, and Windows batch.<br>
   ![Top language](https://img.shields.io/github/languages/top/zincodrone/education) ![Last commit](https://img.shields.io/github/last-commit/zincodrone/education)
 
+## Repo stats
+
+Last 14 days, as of December 30, 2026. Clone counts may include bots and automated jobs.
+
+| Repo | Clones | Unique cloners | Page views | Stars |
+| --- | ---: | ---: | ---: | ---: |
+| [curiosity-lab](https://github.com/zincodrone/curiosity-lab) | 45 | 27 | 0 | 0 |
+| [zincodrone](https://github.com/zincodrone/zincodrone) | 29 | 16 | 0 | 0 |
+| [zinco.gay-website](https://github.com/zincodrone/zinco.gay-website) | 15 | 9 | 0 | 0 |
+| [gis-preflight](https://github.com/zincodrone/gis-preflight) | 9 | 8 | 0 | 0 |
+| [site-watch](https://github.com/zincodrone/site-watch) | 7 | 6 | 0 | 0 |
+| [education](https://github.com/zincodrone/education) | 7 | 7 | 1 | 0 |
+
 ## Contact
 
 Discord: @zincodrone
