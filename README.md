@@ -16,6 +16,20 @@ I focus on small Python command-line tools that catch problems early, like websi
 - **[Education](https://github.com/zincodrone/education)**: my coursework and scripting exercises in Bash, PowerShell, and Windows batch.<br>
   ![Top language](https://img.shields.io/github/languages/top/zincodrone/education) ![Last commit](https://img.shields.io/github/last-commit/zincodrone/education)
 
+## Code by language
+
+About 4,702 lines across my public repos, as of December 30, 2026. This includes code written with AI help and leaves out forks, notes, and config files.
+
+| Language | Lines | Share |
+| --- | ---: | ---: |
+| Python | 2,750 | 58.5% |
+| HTML | 536 | 11.4% |
+| CSS | 486 | 10.3% |
+| PowerShell | 353 | 7.5% |
+| JavaScript | 325 | 6.9% |
+| Shell | 178 | 3.8% |
+| Batch | 74 | 1.6% |
+
 ## Repo stats
 
 Last 14 days, as of December 30, 2026. Clone counts may include bots and automated jobs.
