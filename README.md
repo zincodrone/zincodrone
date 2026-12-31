@@ -18,30 +18,30 @@ I focus on small Python command-line tools that catch problems early, like websi
 
 ## Code by language
 
-About 4,702 lines across my public repos, as of December 30, 2026. This includes code written with AI help and leaves out forks, notes, and config files.
+About 8,291 lines across my public repos, as of December 31, 2026. This includes code written with AI help and leaves out forks, notes, and config files.
 
 | Language | Lines | Share |
 | --- | ---: | ---: |
-| Python | 2,750 | 58.5% |
-| HTML | 536 | 11.4% |
-| CSS | 486 | 10.3% |
-| PowerShell | 353 | 7.5% |
-| JavaScript | 325 | 6.9% |
-| Shell | 178 | 3.8% |
-| Batch | 74 | 1.6% |
+| Python | 6,339 | 76.5% |
+| HTML | 536 | 6.5% |
+| CSS | 486 | 5.9% |
+| PowerShell | 353 | 4.3% |
+| JavaScript | 325 | 3.9% |
+| Shell | 178 | 2.1% |
+| Batch | 74 | 0.9% |
 
 ## Repo stats
 
-Last 14 days, as of December 30, 2026. Clone counts may include bots and automated jobs.
+Last 14 days, as of December 31, 2026. Clone counts may include bots and automated jobs.
 
 | Repo | Clones | Unique cloners | Page views | Stars |
 | --- | ---: | ---: | ---: | ---: |
-| [curiosity-lab](https://github.com/zincodrone/curiosity-lab) | 45 | 27 | 0 | 0 |
-| [zincodrone](https://github.com/zincodrone/zincodrone) | 29 | 16 | 0 | 0 |
-| [zinco.gay-website](https://github.com/zincodrone/zinco.gay-website) | 15 | 9 | 0 | 0 |
-| [gis-preflight](https://github.com/zincodrone/gis-preflight) | 9 | 8 | 0 | 0 |
-| [site-watch](https://github.com/zincodrone/site-watch) | 7 | 6 | 0 | 0 |
-| [education](https://github.com/zincodrone/education) | 7 | 7 | 1 | 0 |
+| [zincodrone](https://github.com/zincodrone/zincodrone) | 98 | 43 | 0 | 0 |
+| [curiosity-lab](https://github.com/zincodrone/curiosity-lab) | 80 | 45 | 0 | 0 |
+| [zinco.gay-website](https://github.com/zincodrone/zinco.gay-website) | 16 | 9 | 0 | 0 |
+| [gis-preflight](https://github.com/zincodrone/gis-preflight) | 15 | 13 | 0 | 0 |
+| [site-watch](https://github.com/zincodrone/site-watch) | 13 | 11 | 0 | 0 |
+| [education](https://github.com/zincodrone/education) | 7 | 6 | 1 | 0 |
 
 ## Contact
 
