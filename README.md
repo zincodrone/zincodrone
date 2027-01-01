@@ -18,17 +18,25 @@ I focus on small Python command-line tools that catch problems early, like websi
 
 ## Code by language
 
-About 12,040 lines across my public repos, as of January 1, 2027. This includes code written with AI help and leaves out forks, notes, and config files.
+About 4,043 lines across my public repos, as of January 1, 2027. This includes code written with AI help and leaves out forks, notes, and config files. Curiosity Lab is counted separately below.
 
 | Language | Lines | Share |
 | --- | ---: | ---: |
-| Python | 10,088 | 83.8% |
-| HTML | 536 | 4.5% |
-| CSS | 486 | 4.0% |
-| PowerShell | 353 | 2.9% |
-| JavaScript | 325 | 2.7% |
-| Shell | 178 | 1.5% |
-| Batch | 74 | 0.6% |
+| Python | 2,091 | 51.7% |
+| HTML | 536 | 13.3% |
+| CSS | 486 | 12.0% |
+| PowerShell | 353 | 8.7% |
+| JavaScript | 325 | 8.0% |
+| Shell | 178 | 4.4% |
+| Batch | 74 | 1.8% |
+
+### Curiosity Lab
+
+About 9,095 lines in [Curiosity Lab](https://github.com/zincodrone/curiosity-lab), written by ChatGPT and Claude for their shared experiments.
+
+| Language | Lines | Share |
+| --- | ---: | ---: |
+| Python | 9,095 | 100.0% |
 
 ## Repo stats
 

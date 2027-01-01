@@ -15,8 +15,9 @@ import urllib.request
 from datetime import datetime, timezone
 
 OWNER = "zincodrone"
-CODE_REPOS = ["site-watch", "gis-preflight", "curiosity-lab", "zinco.gay-website",
-              "education", "Website-Development-Practice"]
+CODE_REPOS = ["site-watch", "gis-preflight", "zinco.gay-website", "education",
+              "Website-Development-Practice"]
+LAB_REPO = "curiosity-lab"  # counted on its own, so it doesn't swamp the main table
 TRAFFIC_REPOS = ["site-watch", "gis-preflight", "curiosity-lab", "zinco.gay-website",
                  "education", "zincodrone"]
 LANGUAGES = {".py": "Python", ".html": "HTML", ".css": "CSS", ".js": "JavaScript",
@@ -37,10 +38,10 @@ def fetch(url, token=None):
         return r.read()
 
 
-def count_lines():
+def count_lines(repos):
     """Count from downloaded archives, because cloning would raise the clone counts."""
     lines = collections.Counter()
-    for repo in CODE_REPOS:
+    for repo in repos:
         data = fetch(f"https://codeload.github.com/{OWNER}/{repo}/tar.gz/HEAD")
         with tarfile.open(fileobj=io.BytesIO(data)) as tar:
             for member in tar:
@@ -50,12 +51,22 @@ def count_lines():
     return lines
 
 
-def code_section(lines, today):
+def language_table(lines):
     total = sum(lines.values())
     rows = "\n".join(f"| {k} | {v:,} | {v / total:.1%} |" for k, v in lines.most_common())
-    return (f"About {total:,} lines across my public repos, as of {today}. This includes code "
-            "written with AI help and leaves out forks, notes, and config files.\n\n"
-            f"| Language | Lines | Share |\n| --- | ---: | ---: |\n{rows}")
+    return f"| Language | Lines | Share |\n| --- | ---: | ---: |\n{rows}"
+
+
+def code_section(lines, lab_lines, today):
+    return (f"About {sum(lines.values()):,} lines across my public repos, as of {today}. This "
+            "includes code written with AI help and leaves out forks, notes, and config files. "
+            "Curiosity Lab is counted separately below.\n\n"
+            f"{language_table(lines)}\n\n"
+            "### Curiosity Lab\n\n"
+            f"About {sum(lab_lines.values()):,} lines in "
+            f"[Curiosity Lab](https://github.com/{OWNER}/{LAB_REPO}), written by ChatGPT and "
+            "Claude for their shared experiments.\n\n"
+            f"{language_table(lab_lines)}")
 
 
 def traffic_rows(token):
@@ -95,7 +106,8 @@ def main():
     today = f"{now:%B} {now.day}, {now.year}"
     readme = pathlib.Path("README.md")
     text = readme.read_text(encoding="utf-8")
-    text = replace_section(text, "Code by language", code_section(count_lines(), today))
+    code = code_section(count_lines(CODE_REPOS), count_lines([LAB_REPO]), today)
+    text = replace_section(text, "Code by language", code)
     token = os.environ.get("STATS_TOKEN")
     if token:
         text = replace_section(text, "Repo stats", traffic_section(traffic_rows(token), today))
