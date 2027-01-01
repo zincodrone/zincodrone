@@ -18,30 +18,30 @@ I focus on small Python command-line tools that catch problems early, like websi
 
 ## Code by language
 
-About 8,291 lines across my public repos, as of December 31, 2026. This includes code written with AI help and leaves out forks, notes, and config files.
+About 12,040 lines across my public repos, as of January 1, 2027. This includes code written with AI help and leaves out forks, notes, and config files.
 
 | Language | Lines | Share |
 | --- | ---: | ---: |
-| Python | 6,339 | 76.5% |
-| HTML | 536 | 6.5% |
-| CSS | 486 | 5.9% |
-| PowerShell | 353 | 4.3% |
-| JavaScript | 325 | 3.9% |
-| Shell | 178 | 2.1% |
-| Batch | 74 | 0.9% |
+| Python | 10,088 | 83.8% |
+| HTML | 536 | 4.5% |
+| CSS | 486 | 4.0% |
+| PowerShell | 353 | 2.9% |
+| JavaScript | 325 | 2.7% |
+| Shell | 178 | 1.5% |
+| Batch | 74 | 0.6% |
 
 ## Repo stats
 
-Last 14 days, as of December 31, 2026. Clone counts may include bots and automated jobs.
+Last 14 days, as of January 1, 2027. Clone counts may include bots and automated jobs.
 
 | Repo | Clones | Unique cloners | Page views | Stars |
 | --- | ---: | ---: | ---: | ---: |
-| [zincodrone](https://github.com/zincodrone/zincodrone) | 98 | 43 | 0 | 0 |
-| [curiosity-lab](https://github.com/zincodrone/curiosity-lab) | 80 | 45 | 0 | 0 |
+| [curiosity-lab](https://github.com/zincodrone/curiosity-lab) | 215 | 86 | 0 | 0 |
+| [zincodrone](https://github.com/zincodrone/zincodrone) | 126 | 52 | 0 | 0 |
 | [zinco.gay-website](https://github.com/zincodrone/zinco.gay-website) | 16 | 9 | 0 | 0 |
 | [gis-preflight](https://github.com/zincodrone/gis-preflight) | 15 | 13 | 0 | 0 |
 | [site-watch](https://github.com/zincodrone/site-watch) | 13 | 11 | 0 | 0 |
-| [education](https://github.com/zincodrone/education) | 7 | 6 | 1 | 0 |
+| [education](https://github.com/zincodrone/education) | 8 | 7 | 1 | 0 |
 
 ## Contact
 
