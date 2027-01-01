@@ -1,4 +1,4 @@
-"""Refresh the "Code by language" and "Repo stats" tables in README.md.
+"""Refresh the project languages, "Code by language" and "Repo stats" in README.md.
 
 Repos are listed by name so a private repo is never published by accident.
 STATS_TOKEN needs read access to "Administration" for TRAFFIC_REPOS. Without
@@ -38,17 +38,29 @@ def fetch(url, token=None):
         return r.read()
 
 
-def count_lines(repos):
+def count_lines(repo):
     """Count from downloaded archives, because cloning would raise the clone counts."""
     lines = collections.Counter()
-    for repo in repos:
-        data = fetch(f"https://codeload.github.com/{OWNER}/{repo}/tar.gz/HEAD")
-        with tarfile.open(fileobj=io.BytesIO(data)) as tar:
-            for member in tar:
-                name = language(member.name)
-                if member.isfile() and name:
-                    lines[name] += len(tar.extractfile(member).read().splitlines())
+    data = fetch(f"https://codeload.github.com/{OWNER}/{repo}/tar.gz/HEAD")
+    with tarfile.open(fileobj=io.BytesIO(data)) as tar:
+        for member in tar:
+            name = language(member.name)
+            if member.isfile() and name:
+                lines[name] += len(tar.extractfile(member).read().splitlines())
     return lines
+
+
+def add_project_languages(text, counts):
+    """Write each project's languages after its "Last commit" badge."""
+    for repo, lines in counts.items():
+        total = sum(lines.values())
+        if not total:
+            continue
+        shares = ", ".join(f"{k} {v / total:.1%}".replace("100.0%", "100%")
+                           for k, v in lines.most_common())
+        text = re.sub(rf"(?m)^(  !\[Last commit\]\(\S+/{re.escape(repo)}\)).*$",
+                      lambda m: f"{m[1]} {shares}", text)
+    return text
 
 
 def language_table(lines):
@@ -106,7 +118,10 @@ def main():
     today = f"{now:%B} {now.day}, {now.year}"
     readme = pathlib.Path("README.md")
     text = readme.read_text(encoding="utf-8")
-    code = code_section(count_lines(CODE_REPOS), count_lines([LAB_REPO]), today)
+    counts = {repo: count_lines(repo) for repo in [*CODE_REPOS, LAB_REPO]}
+    text = add_project_languages(text, counts)
+    main_lines = sum((counts[repo] for repo in CODE_REPOS), collections.Counter())
+    code = code_section(main_lines, counts[LAB_REPO], today)
     text = replace_section(text, "Code by language", code)
     token = os.environ.get("STATS_TOKEN")
     if token:
