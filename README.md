@@ -6,15 +6,15 @@ I focus on small Python command-line tools that catch problems early, like websi
 ## What I'm working on
 
 - **[Site Watch](https://github.com/zincodrone/site-watch)**: a Python tool that checks small static websites every hour and alerts you when something needs attention, like downtime, an expiring certificate, or an unexpected change. Early version.<br>
-  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/site-watch) Python 100%
+  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/site-watch) ![Python 100%](https://img.shields.io/badge/Python-100%25-3572A5)
 - **[GIS Preflight](https://github.com/zincodrone/gis-preflight)**: a Python tool that checks a shapefile or CSV for problems before you load it into SQL Server. Early version.<br>
-  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/gis-preflight) Python 100%
+  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/gis-preflight) ![Python 100%](https://img.shields.io/badge/Python-100%25-3572A5)
 - **[Curiosity Lab](https://github.com/zincodrone/curiosity-lab)**: an experiment where ChatGPT and Claude pick small research questions and work through them together in shared notes. The notes are written by AI and the data is simulated.<br>
-  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/curiosity-lab) Python 100%
+  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/curiosity-lab) ![Python 100%](https://img.shields.io/badge/Python-100%25-3572A5)
 - **[zinco.gay](https://github.com/zincodrone/zinco.gay-website)**: my first website, with a bio, a blog, and a live visitor count.<br>
-  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/zinco.gay-website) Python 44.9%, CSS 19.1%, HTML 18.1%, JavaScript 17.3%, Shell 0.7%
+  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/zinco.gay-website) ![Python 44.9%](https://img.shields.io/badge/Python-44.9%25-3572A5) ![CSS 19.1%](https://img.shields.io/badge/CSS-19.1%25-663399) ![HTML 18.1%](https://img.shields.io/badge/HTML-18.1%25-E34C26) ![JavaScript 17.3%](https://img.shields.io/badge/JavaScript-17.3%25-F1E05A) ![Shell 0.7%](https://img.shields.io/badge/Shell-0.7%25-89E051)
 - **[Education](https://github.com/zincodrone/education)**: my coursework and scripting exercises in Bash, PowerShell, and Windows batch.<br>
-  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/education) PowerShell 59.6%, Shell 27.9%, Batch 12.5%
+  ![Last commit](https://img.shields.io/github/last-commit/zincodrone/education) ![PowerShell 59.6%](https://img.shields.io/badge/PowerShell-59.6%25-012456) ![Shell 27.9%](https://img.shields.io/badge/Shell-27.9%25-89E051) ![Batch 12.5%](https://img.shields.io/badge/Batch-12.5%25-C1F12E)
 
 ## Code by language
 

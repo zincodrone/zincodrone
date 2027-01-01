@@ -23,6 +23,9 @@ TRAFFIC_REPOS = ["site-watch", "gis-preflight", "curiosity-lab", "zinco.gay-webs
 LANGUAGES = {".py": "Python", ".html": "HTML", ".css": "CSS", ".js": "JavaScript",
              ".ps1": "PowerShell", ".sh": "Shell", ".bat": "Batch"}
 
+BADGE_COLORS = {"Python": "3572A5", "HTML": "E34C26", "CSS": "663399", "JavaScript": "F1E05A",
+                "PowerShell": "012456", "Shell": "89E051", "Batch": "C1F12E"}
+
 
 def language(path):
     if path.endswith(".githooks/pre-push"):
@@ -50,16 +53,21 @@ def count_lines(repo):
     return lines
 
 
+def language_badge(name, share):
+    percent = f"{share:.1%}".replace("100.0%", "100%")
+    url = f"https://img.shields.io/badge/{name}-{percent.replace('%', '%25')}-{BADGE_COLORS[name]}"
+    return f"![{name} {percent}]({url})"
+
+
 def add_project_languages(text, counts):
-    """Write each project's languages after its "Last commit" badge."""
+    """Put a badge for each of a project's languages after its "Last commit" badge."""
     for repo, lines in counts.items():
         total = sum(lines.values())
         if not total:
             continue
-        shares = ", ".join(f"{k} {v / total:.1%}".replace("100.0%", "100%")
-                           for k, v in lines.most_common())
+        badges = " ".join(language_badge(k, v / total) for k, v in lines.most_common())
         text = re.sub(rf"(?m)^(  !\[Last commit\]\(\S+/{re.escape(repo)}\)).*$",
-                      lambda m: f"{m[1]} {shares}", text)
+                      lambda m: f"{m[1]} {badges}", text)
     return text
 
 
