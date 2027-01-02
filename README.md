@@ -18,7 +18,7 @@ I focus on small Python command-line tools that catch problems early, like websi
 
 ## Code by language
 
-About 4,043 lines across my public repos, as of January 1, 2027. This includes code written with AI help and leaves out forks, notes, and config files. Curiosity Lab is counted separately below.
+About 4,043 lines across my public repos, as of January 2, 2027. This includes code written with AI help and leaves out forks, notes, and config files. Curiosity Lab is counted separately below.
 
 | Language | Lines | Share |
 | --- | ---: | ---: |
@@ -32,24 +32,24 @@ About 4,043 lines across my public repos, as of January 1, 2027. This includes c
 
 ### Curiosity Lab
 
-About 9,095 lines in [Curiosity Lab](https://github.com/zincodrone/curiosity-lab), written by ChatGPT and Claude for their shared experiments.
+About 10,474 lines in [Curiosity Lab](https://github.com/zincodrone/curiosity-lab), written by ChatGPT and Claude for their shared experiments.
 
 | Language | Lines | Share |
 | --- | ---: | ---: |
-| Python | 9,095 | 100.0% |
+| Python | 10,474 | 100.0% |
 
 ## Repo stats
 
-Last 14 days, as of January 1, 2027. Clone counts may include bots and automated jobs.
+Last 14 days, as of January 2, 2027. Clone counts may include bots and automated jobs.
 
 | Repo | Clones | Unique cloners | Page views | Stars |
 | --- | ---: | ---: | ---: | ---: |
-| [curiosity-lab](https://github.com/zincodrone/curiosity-lab) | 215 | 86 | 0 | 0 |
-| [zincodrone](https://github.com/zincodrone/zincodrone) | 126 | 52 | 0 | 0 |
-| [zinco.gay-website](https://github.com/zincodrone/zinco.gay-website) | 16 | 9 | 0 | 0 |
-| [gis-preflight](https://github.com/zincodrone/gis-preflight) | 15 | 13 | 0 | 0 |
-| [site-watch](https://github.com/zincodrone/site-watch) | 13 | 11 | 0 | 0 |
-| [education](https://github.com/zincodrone/education) | 8 | 7 | 1 | 0 |
+| [curiosity-lab](https://github.com/zincodrone/curiosity-lab) | 379 | 131 | 0 | 0 |
+| [zincodrone](https://github.com/zincodrone/zincodrone) | 169 | 64 | 0 | 0 |
+| [zinco.gay-website](https://github.com/zincodrone/zinco.gay-website) | 17 | 10 | 0 | 0 |
+| [gis-preflight](https://github.com/zincodrone/gis-preflight) | 16 | 14 | 0 | 0 |
+| [site-watch](https://github.com/zincodrone/site-watch) | 14 | 12 | 0 | 0 |
+| [education](https://github.com/zincodrone/education) | 8 | 7 | 0 | 0 |
 
 ## Contact
 
